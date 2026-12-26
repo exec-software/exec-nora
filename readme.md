@@ -9,7 +9,8 @@ Use the same project definitions in CLion, a terminal or CI. When you add a
 source file, reload the CMake project to include it in the next build.
 
 [Function reference](docs/reference.md) · [Contributing](CONTRIBUTING.md) ·
-[Security](SECURITY.md)
+[Security](SECURITY.md) ·
+[Support Execute Software on Ko-fi](https://ko-fi.com/execsoftware)
 
 ## Build a workspace
 
@@ -115,7 +116,7 @@ platform filters, package configuration and generated definitions.
 
 ## Project information
 
-[Contributors](CONTRIBUTORS.md) · [Support on Ko-fi](https://ko-fi.com/execsoftware) ·
+[Contributors](CONTRIBUTORS.md) ·
 [Enterprise support](mailto:admin@executesoftware.com)
 
 Execute Software distributes Nora under the [MIT License](LICENSE).
