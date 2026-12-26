@@ -21,7 +21,7 @@ workspace around it, so it cannot be built on its own. Build a workspace
 instead:
 
 1. Prepare the layout and the `.nora` anchor with `./scripts/install.sh`.
-2. Declare at least one project, as the [README](README.md) quick start shows.
+2. Declare at least one project, as the [README](readme.md) quick start shows.
 3. Configure from clean and build:
 
 ```sh
