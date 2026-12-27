@@ -32,3 +32,6 @@ Thumbs.db
 
 # Python bytecode cache from the publication tooling in scripts/
 __pycache__/
+
+# Local Djinn packages and build outputs
+/.execute/djinn-void/

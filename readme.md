@@ -120,3 +120,7 @@ platform filters, package configuration and generated definitions.
 [Enterprise support](mailto:admin@executesoftware.com)
 
 Execute Software distributes Nora under the [MIT License](LICENSE).
+
+## Source package
+
+[Package Nora with Djinn](docs/djinn.md).
