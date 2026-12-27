@@ -1,0 +1,28 @@
+nildata 1
+object
+  schema is "djinn.project.v1"
+  name is "nora"
+  version is "v1-rc.1"
+  build is an object
+    driver is "project"
+    versionFile is "version"
+    licenseFile is "LICENSE"
+    packageFiles is an array
+      item is "nora.cmake"
+      item is "nora.module.cmake"
+      item is "compiler"
+      item is "core"
+      item is "cxx"
+      item is "package"
+      item is "platform"
+      item is "project"
+      item is "scripts/install.sh"
+      item is "toolchain"
+    end array
+    test is an array
+      item is "python3"
+      item is "-B"
+      item is "scripts/test_audit_secrets.py"
+    end array
+  end object
+end object
